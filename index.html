@@ -1,24 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pierced By Foz</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danielle Fassnacht · Piercer at New Breed Tattoos</title>
+  <meta name="description" content="Danielle Fassnacht (PiercedByFoz): professional body piercing at New Breed Tattoos. Ear, facial and body piercings, jewelry upgrades and aftercare.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&family=Cinzel:wght@400;500;600&family=Arvo:wght@400;700&family=Montserrat:ital,wght@0,300;0,400;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Welcome</h1>
+
+  <!-- Shared paint for every filigree drawing: a silver gradient that slowly slides along the strokes -->
+  <svg class="defs" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="silver" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="120" spreadMethod="reflect">
+        <stop offset="0" stop-color="#7d7d7d"/>
+        <stop offset=".35" stop-color="#cfcfcf"/>
+        <stop offset=".5" stop-color="#ffffff"/>
+        <stop offset=".65" stop-color="#bdbdbd"/>
+        <stop offset="1" stop-color="#8a8a8a"/>
+        <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="520 240" dur="9s" repeatCount="indefinite"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div class="damask" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <a class="nav__mark" href="#top" aria-label="Back to top">Foz</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#piercings">Piercings</a></li>
+        <li><a href="#jewelry">Jewelry</a></li>
+        <li><a href="#aftercare">Aftercare</a></li>
+        <li><a href="#contact" class="nav__cta">Book</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
-    <p>Work in progress, don't judge</p></p>
+    <!-- HERO: the business card, brought to life -->
+    <section class="hero">
+      <div class="frame" aria-hidden="true">
+        <div class="fil corner tl" data-filigree="corner"></div>
+        <div class="fil corner tr" data-filigree="corner"></div>
+        <div class="fil corner bl" data-filigree="corner"></div>
+        <div class="fil corner br" data-filigree="corner"></div>
+      </div>
+      <div class="sparkles" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <h1 class="script silver">Danielle Fassnacht</h1>
+        <div class="fil divider" data-filigree="divider" aria-hidden="true"></div>
+        <p class="hero__role">Piercer at New Breed Tattoos</p>
+        <div class="hero__actions">
+          <a class="btn" href="mailto:Danny@piercedbyfoz.com?subject=Piercing%20appointment">Book a piercing</a>
+          <a class="btn btn--ghost" href="https://www.instagram.com/piercedbyfoz/" target="_blank" rel="noopener">@PiercedByFoz</a>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <header class="section__head">
+        <h2 class="section__title">About Me</h2>
+        <div class="fil divider divider--sm" data-filigree="divider" aria-hidden="true"></div>
+      </header>
+      <!-- EDIT: replace this placeholder bio with your own words -->
+      <div class="prose reveal">
+        <p class="lede">Hi, I'm Danny. I'm a professional body piercer at New Breed Tattoos.</p>
+        <p>Every piercing starts with a conversation about your anatomy, your style and what you want it to look like once it's healed. Then we pick jewelry that fits properly and I place it carefully, without rushing.</p>
+        <p>Whether it's your first lobe or you're planning a full curated ear, I'll walk you through each step so you leave knowing how to look after it.</p>
+      </div>
+    </section>
+
+    <!-- PIERCINGS -->
+    <section class="section" id="piercings">
+      <header class="section__head">
+        <h2 class="section__title">Piercings</h2>
+        <div class="fil divider divider--sm" data-filigree="divider" aria-hidden="true"></div>
+      </header>
+      <!-- EDIT: adjust the lists to match what you offer -->
+      <div class="cards">
+        <article class="card reveal">
+          <div class="fil mini tl" data-filigree="mini"></div><div class="fil mini tr" data-filigree="mini"></div>
+          <div class="fil mini bl" data-filigree="mini"></div><div class="fil mini br" data-filigree="mini"></div>
+          <h3>Ear</h3>
+          <ul><li>Lobe &amp; stacked lobes</li><li>Helix &amp; forward helix</li><li>Conch</li><li>Tragus &amp; anti-tragus</li><li>Daith &amp; rook</li><li>Industrial</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="fil mini tl" data-filigree="mini"></div><div class="fil mini tr" data-filigree="mini"></div>
+          <div class="fil mini bl" data-filigree="mini"></div><div class="fil mini br" data-filigree="mini"></div>
+          <h3>Face</h3>
+          <ul><li>Nostril</li><li>Septum</li><li>Eyebrow</li><li>Labret &amp; lip</li><li>Medusa</li><li>Bridge</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="fil mini tl" data-filigree="mini"></div><div class="fil mini tr" data-filigree="mini"></div>
+          <div class="fil mini bl" data-filigree="mini"></div><div class="fil mini br" data-filigree="mini"></div>
+          <h3>Body</h3>
+          <ul><li>Navel</li><li>Nipple</li><li>Surface piercings</li><li>Dermal anchors</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="fil mini tl" data-filigree="mini"></div><div class="fil mini tr" data-filigree="mini"></div>
+          <div class="fil mini bl" data-filigree="mini"></div><div class="fil mini br" data-filigree="mini"></div>
+          <h3>Services</h3>
+          <ul><li>Jewelry upgrades</li><li>Downsizing</li><li>Ear curation</li><li>Piercing check-ups</li></ul>
+        </article>
+      </div>
+      <p class="note reveal">Pricing depends on the piercing and the jewelry you choose. Ask me for a quote.</p>
+    </section>
+
+    <!-- JEWELRY -->
+    <section class="section section--split" id="jewelry">
+      <header class="section__head">
+        <h2 class="section__title">Jewelry</h2>
+        <div class="fil divider divider--sm" data-filigree="divider" aria-hidden="true"></div>
+      </header>
+      <!-- EDIT: confirm these match the materials and brands you actually stock -->
+      <div class="prose reveal">
+        <p>What goes into a fresh piercing matters as much as where it goes. I use body-safe materials made for healing piercings, such as implant-grade titanium and solid gold, and I size every piece to your anatomy.</p>
+        <p>Already healed? Come in for an upgrade. I can swap in something special and make sure it fits well.</p>
+      </div>
+    </section>
+
+    <!-- AFTERCARE -->
+    <section class="section" id="aftercare">
+      <header class="section__head">
+        <h2 class="section__title">Aftercare</h2>
+        <div class="fil divider divider--sm" data-filigree="divider" aria-hidden="true"></div>
+      </header>
+      <!-- EDIT: align with the aftercare instructions you give clients -->
+      <ol class="steps reveal">
+        <li><span class="steps__num">I</span><div><h3>Cleanse</h3><p>Spray sterile saline wound wash on the piercing once or twice a day. Gently pat it dry with clean, disposable paper.</p></div></li>
+        <li><span class="steps__num">II</span><div><h3>Leave it be</h3><p>Don't twist, turn or fiddle with the jewelry. Touch it only with freshly washed hands.</p></div></li>
+        <li><span class="steps__num">III</span><div><h3>Protect it</h3><p>Stay out of pools, hot tubs and open water while it heals. Avoid sleeping on it where you can.</p></div></li>
+        <li><span class="steps__num">IV</span><div><h3>Check in</h3><p>Come back to have your jewelry downsized when it's time, or any time something doesn't feel right.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- CONTACT: a living version of the business card -->
+    <section class="section contact" id="contact">
+      <div class="contact__card reveal">
+        <div class="fil corner tl" data-filigree="corner" aria-hidden="true"></div>
+        <div class="fil corner tr" data-filigree="corner" aria-hidden="true"></div>
+        <div class="fil corner bl" data-filigree="corner" aria-hidden="true"></div>
+        <div class="fil corner br" data-filigree="corner" aria-hidden="true"></div>
+
+        <p class="script silver contact__name">Danielle Fassnacht</p>
+        <div class="fil divider divider--sm" data-filigree="divider" aria-hidden="true"></div>
+        <p class="hero__role">Piercer at New Breed Tattoos</p>
+
+        <h2 class="contact__title">Contact Me</h2>
+        <ul class="contact__links">
+          <li><a href="https://www.instagram.com/piercedbyfoz/" target="_blank" rel="noopener">@PiercedByFoz</a></li>
+          <li><a href="mailto:Danny@piercedbyfoz.com">Danny@piercedbyfoz.com</a></li>
+          <li><a href="https://piercedbyfoz.com">PiercedByFoz.com</a></li>
+        </ul>
+        <!-- EDIT: add the studio address and opening hours here -->
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026</p>
+  <footer class="footer">
+    <div class="fil divider divider--xs" data-filigree="divider" aria-hidden="true"></div>
+    <p>&copy; <span id="year"></span> PiercedByFoz &middot; Danielle Fassnacht</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
